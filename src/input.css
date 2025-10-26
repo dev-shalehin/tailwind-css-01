@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer components{
+    .navbar{
+        @apply md:w-[60%] md:static md:min-h-fit absolute -right-full top-full bg-white md:text-right min-h-[50vh] w-screen text-center;
+        transition: all .5s ease-in-out;
+    }
+    .container{
+        @apply mx-3 md:mx-auto w-full md:w-[90%] lg:w-[80%];
+    }
+}
+
